@@ -1,0 +1,81 @@
+qid,query,method,FK grade,unjudged,P@k,nDCG@k,Und@k
+q01,high blood pressure,tfidf,7.44,0,1.0,0.9026211001048624,1.0
+q01,high blood pressure,bm25,8.58,0,1.0,0.9026211001048624,1.0
+q01,high blood pressure,bm25_qe,10.7,0,0.8,0.5157051110116302,1.0
+q01,high blood pressure,healthlens,10.7,0,0.8,0.5157051110116302,1.0
+q02,what is hba1c,tfidf,9.0,0,0.4,0.8401851084845681,1.0
+q02,what is hba1c,bm25,9.0,0,0.4,0.8401851084845681,1.0
+q02,what is hba1c,bm25_qe,9.620000000000001,0,0.6,0.9260446319296772,0.6
+q02,what is hba1c,healthlens,7.94,0,0.8,1.0,1.0
+q03,memory loss in older adults,tfidf,11.16,0,0.2,0.08703245752405495,1.0
+q03,memory loss in older adults,bm25,9.940000000000001,0,0.6,0.3901571199623462,1.0
+q03,memory loss in older adults,bm25_qe,10.379999999999999,0,1.0,0.850834274847108,1.0
+q03,memory loss in older adults,healthlens,10.379999999999999,0,1.0,0.850834274847108,1.0
+q04,kidney stones treatment,tfidf,7.720000000000001,0,1.0,0.6134648581575843,1.0
+q04,kidney stones treatment,bm25,9.52,0,1.0,0.9578347709816888,1.0
+q04,kidney stones treatment,bm25_qe,11.14,0,0.6,0.57216833731024,0.8
+q04,kidney stones treatment,healthlens,9.86,0,0.8,0.8198025393486036,1.0
+q05,shortness of breath causes,tfidf,10.98,0,0.4,0.3156484524795145,1.0
+q05,shortness of breath causes,bm25,9.24,0,0.6,0.6164336326286644,1.0
+q05,shortness of breath causes,bm25_qe,12.86,0,0.8,0.8687949224876582,1.0
+q05,shortness of breath causes,healthlens,11.0,0,0.8,0.8687949224876582,1.0
+q06,sugar in urine,tfidf,10.98,0,0.4,0.4367467095119258,1.0
+q06,sugar in urine,bm25,12.3,0,0.4,0.7653606369886217,1.0
+q06,sugar in urine,bm25_qe,12.48,0,0.6,0.7122630665145961,1.0
+q06,sugar in urine,healthlens,10.16,0,0.6,0.7122630665145961,1.0
+q07,heart attack symptoms,tfidf,7.5,0,1.0,1.0,1.0
+q07,heart attack symptoms,bm25,9.28,0,1.0,1.0,1.0
+q07,heart attack symptoms,bm25_qe,7.859999999999999,0,0.6,0.46833353769986336,0.8
+q07,heart attack symptoms,healthlens,7.859999999999999,0,0.6,0.46833353769986336,0.8
+q08,underactive thyroid symptoms,tfidf,19.22,0,0.6,0.804532155482531,0.8
+q08,underactive thyroid symptoms,bm25,13.12,0,0.4,0.6051906348295047,1.0
+q08,underactive thyroid symptoms,bm25_qe,14.34,0,0.4,0.6051906348295047,1.0
+q08,underactive thyroid symptoms,healthlens,14.34,0,0.4,0.6051906348295047,1.0
+q09,protein in urine meaning,tfidf,11.780000000000001,0,0.0,0.0,1.0
+q09,protein in urine meaning,bm25,12.1,0,0.2,0.0781764177375172,0.4
+q09,protein in urine meaning,bm25_qe,13.780000000000001,0,0.8,0.8724997542842517,0.8
+q09,protein in urine meaning,healthlens,13.319999999999999,0,0.6,0.7854672967601968,0.8
+q10,what is a mammogram,tfidf,8.74,0,0.6,0.9128781396400242,1.0
+q10,what is a mammogram,bm25,8.74,0,0.6,0.751623600785961,1.0
+q10,what is a mammogram,bm25_qe,11.620000000000001,0,0.4,0.5364180057596336,0.8
+q10,what is a mammogram,healthlens,8.74,0,0.6,0.751623600785961,1.0
+q11,thinning bones,tfidf,11.34,0,0.6,0.8616869342799657,0.6
+q11,thinning bones,bm25,11.680000000000001,0,0.6,0.8616869342799657,0.8
+q11,thinning bones,bm25_qe,11.4,0,0.6,0.9055866445611575,1.0
+q11,thinning bones,healthlens,11.4,0,0.6,0.9055866445611575,1.0
+q12,acid reflux treatment,tfidf,11.52,0,0.0,0.0,1.0
+q12,acid reflux treatment,bm25,15.26,0,0.0,0.0,0.6
+q12,acid reflux treatment,bm25_qe,18.4,0,0.8,1.0,1.0
+q12,acid reflux treatment,healthlens,18.4,0,0.8,1.0,1.0
+q13,blood clot in leg,tfidf,11.1,0,0.6,0.2926628205020227,1.0
+q13,blood clot in leg,bm25,10.34,0,0.8,0.6086067874378557,1.0
+q13,blood clot in leg,bm25_qe,9.98,0,0.8,0.7163012699927473,1.0
+q13,blood clot in leg,healthlens,9.18,0,0.8,0.8732175842103337,1.0
+q14,is breast cancer inherited,tfidf,7.140000000000001,0,1.0,0.36528481497527493,1.0
+q14,is breast cancer inherited,bm25,10.42,0,1.0,0.8480742992651266,1.0
+q14,is breast cancer inherited,bm25_qe,9.440000000000001,0,0.8,0.3938319821465464,0.8
+q14,is breast cancer inherited,healthlens,9.440000000000001,0,0.8,0.4240706928044361,0.8
+q15,trouble sleeping older adults,tfidf,10.6,0,0.2,0.3065735963827292,1.0
+q15,trouble sleeping older adults,bm25,10.16,0,0.4,1.0,1.0
+q15,trouble sleeping older adults,bm25_qe,10.16,0,0.4,1.0,1.0
+q15,trouble sleeping older adults,healthlens,9.48,0,0.4,1.0,1.0
+q16,swelling in legs and feet,tfidf,9.16,0,0.4,0.36005461457723403,1.0
+q16,swelling in legs and feet,bm25,9.940000000000001,0,0.6,0.6548086577531307,1.0
+q16,swelling in legs and feet,bm25_qe,12.6,0,0.8,0.8539316501572937,1.0
+q16,swelling in legs and feet,healthlens,12.6,0,0.8,0.830419897363192,1.0
+q17,what causes gout,tfidf,9.1,0,0.8,0.5993516528688179,1.0
+q17,what causes gout,bm25,11.64,0,1.0,1.0,1.0
+q17,what causes gout,bm25_qe,12.26,0,1.0,1.0,1.0
+q17,what causes gout,healthlens,10.559999999999999,0,1.0,1.0,1.0
+q18,colon cancer screening,tfidf,8.72,0,0.8,0.8687949224876582,1.0
+q18,colon cancer screening,bm25,11.76,0,0.6,0.4912596920895758,1.0
+q18,colon cancer screening,bm25_qe,10.76,0,1.0,1.0,1.0
+q18,colon cancer screening,healthlens,10.76,0,1.0,1.0,1.0
+q19,diabetic eye problems,tfidf,8.48,0,0.4,0.38722694780001,1.0
+q19,diabetic eye problems,bm25,7.640000000000001,0,0.8,0.7713398810938545,1.0
+q19,diabetic eye problems,bm25_qe,7.640000000000001,0,0.8,0.7713398810938545,1.0
+q19,diabetic eye problems,healthlens,7.640000000000001,0,0.8,0.7521109272785776,1.0
+q20,shingles symptoms,tfidf,7.359999999999999,0,1.0,0.8106961231285943,1.0
+q20,shingles symptoms,bm25,7.56,0,1.0,0.8249925457400985,1.0
+q20,shingles symptoms,bm25_qe,9.26,0,1.0,0.6670734657505132,1.0
+q20,shingles symptoms,healthlens,8.5,0,1.0,0.7743787950430012,1.0

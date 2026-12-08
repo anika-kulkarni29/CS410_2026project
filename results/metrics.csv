@@ -1,0 +1,5 @@
+,P@5,nDCG@5,Und@5,FK grade,unjudged
+M1 · TF-IDF (baseline),0.57,0.538,0.97,9.952,0.0
+M2 · BM25,0.65,0.698,0.94,10.411,0.0
+M3 · BM25 + query expansion,0.73,0.762,0.93,11.334,0.0
+M4 · HealthLens (BM25 + QE + readability + reliability),0.75,0.797,0.97,10.613,0.0

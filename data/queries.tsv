@@ -1,0 +1,21 @@
+qid	query	type
+q01	high blood pressure	lay term
+q02	what is hba1c	clinical term
+q03	memory loss in older adults	lay question
+q04	kidney stones treatment	term + intent
+q05	shortness of breath causes	lay term
+q06	sugar in urine	lay term
+q07	heart attack symptoms	term + intent
+q08	underactive thyroid symptoms	lay term
+q09	protein in urine meaning	lab result
+q10	what is a mammogram	test
+q11	thinning bones	lay term
+q12	acid reflux treatment	lay term
+q13	blood clot in leg	lay term
+q14	is breast cancer inherited	question
+q15	trouble sleeping older adults	lay question
+q16	swelling in legs and feet	lay term
+q17	what causes gout	question
+q18	colon cancer screening	test
+q19	diabetic eye problems	lay term
+q20	shingles symptoms	term + intent
