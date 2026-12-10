@@ -1,6 +1,9 @@
 # HealthLens — Software Documentation
 
 CS 410 | Information Retrieval | Fall 2026
+## Acknowledgement
+
+Our group used AI agents to assist us in the implementation and debugging of this project. 
 
 ## 1. Project Overview
 
